@@ -13,7 +13,7 @@ Building intelligent applications, scalable backend systems and cloud-native sol
   <a href="https://linkedin.com/in/lokhandepranavv">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://www.courtegeoustech.com/">
+  <a href="https://www.pranavlokhande.vercel.app/">
     <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
@@ -104,7 +104,7 @@ A multi-agent AI collaboration system designed to coordinate specialized agents 
 I'm interested in software engineering opportunities, technical collaborations and building impactful technology solutions.
 
 - [LinkedIn](https://linkedin.com/in/lokhandepranavv)
-- [Website](https://www.courtegeoustech.com/)
+- [Website](https://www.pranavlokhande.vercel.app/)
 
 ---
 
